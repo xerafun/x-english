@@ -1,10 +1,10 @@
-# X-English
+# English.XeraFun
 
 [![CI](https://github.com/xerafun/x-english/actions/workflows/ci.yml/badge.svg)](https://github.com/xerafun/x-english/actions/workflows/ci.yml)
 [![Deploy](https://github.com/xerafun/x-english/actions/workflows/deploy.yml/badge.svg)](https://github.com/xerafun/x-english/actions/workflows/deploy.yml)
 [![Sponsor](https://img.shields.io/badge/Sponsor-❤️-ff69b4.svg)](https://github.com/xerafun/sponsor)
 
-X-English 是 **[XeraFun](https://xerafun.com/)** 旗下的现代化英语学习知识库平台，主要访问域名为 **[english.xerafun.com](https://english.xerafun.com/)**。内容覆盖通用英语能力训练（词汇、语法、听力、阅读、写作）、**PETS-3 专项备考** 与 **自考 13000 专升本英语写作打卡**。
+English.XeraFun 是 **[XeraFun](https://xerafun.com/)** 旗下的现代化英语学习知识库平台，主要访问域名为 **[english.xerafun.com](https://english.xerafun.com/)**。内容覆盖通用英语能力训练（词汇、语法、听力、阅读、写作）、**PETS-3 专项备考** 与 **自考 13000 专升本英语写作打卡**。
 
 ## 🌐 在线地址与站点层级
 

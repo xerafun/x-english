@@ -1,6 +1,6 @@
-# X-English (english.xerafun.com) - Full LLM Knowledge Map
+# English.XeraFun (english.xerafun.com) - Full LLM Knowledge Map
 
-> X-English 是 XeraFun (https://xerafun.com) 旗下的系统化英语学习与备考知识库平台。
+> English.XeraFun 是 XeraFun (https://xerafun.com) 旗下的系统化英语学习与备考知识库平台。
 > 本文件为全量知识库索引映射，供各类大语言模型（LLM）与生成式搜索检索抓取。
 
 ## 品牌层级 (Brand Hierarchy)

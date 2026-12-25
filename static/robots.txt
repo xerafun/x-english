@@ -1,4 +1,4 @@
-# robots.txt for english.xerafun.com (X-English - Sub-project of XeraFun)
+# robots.txt for english.xerafun.com (English.XeraFun - Sub-project of XeraFun)
 # Optimized for traditional search engines (SEO) and generative AI engines (GEO)
 
 User-agent: *

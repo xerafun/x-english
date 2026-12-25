@@ -3,8 +3,8 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'X-English',
-  tagline: 'XeraFun 旗下系统化英语学习平台 · 从零基础到流利表达',
+  title: 'English.XeraFun',
+  tagline: '系统化英语学习平台 · 从零基础到流利表达',
   favicon: 'img/favicon.ico',
 
   future: {
@@ -54,23 +54,23 @@ const config: Config = {
           {
             '@type': 'EducationalOrganization',
             '@id': 'https://english.xerafun.com/#organization',
-            name: 'X-English',
+            name: 'English.XeraFun',
             url: 'https://english.xerafun.com',
             parentOrganization: {
               '@id': 'https://xerafun.com/#organization',
             },
             description:
-              'X-English 是 XeraFun 旗下的系统化英语学习平台，提供语法知识体系、分级词汇、PETS-3备考、自考13000专升本英语专项与互动学习工具。',
+              'English.XeraFun 是 XeraFun 旗下的系统化英语学习平台，提供语法知识体系、分级词汇、PETS-3备考、自考13000专升本英语专项与互动学习工具。',
           },
           {
             '@type': 'WebSite',
             '@id': 'https://english.xerafun.com/#website',
             url: 'https://english.xerafun.com',
-            name: 'X-English',
+            name: 'English.XeraFun',
             alternateName: [
+              'X-English',
               'XeraFun English',
               'XeraFun 英语',
-              'X-English 英语学习平台',
             ],
             isPartOf: {
               '@type': 'WebSite',
@@ -83,7 +83,7 @@ const config: Config = {
             },
             inLanguage: 'zh-CN',
             description:
-              'X-English（XeraFun 旗下英语学习平台）提供系统化英语学习资源：语法结构图解、分级核心词汇、PETS-3专项备考、自考13000专升本英语及交互式打卡练习。',
+              'English.XeraFun（XeraFun 旗下英语学习平台）提供系统化英语学习资源：语法结构图解、分级核心词汇、PETS-3专项备考、自考13000专升本英语及交互式打卡练习。',
           },
         ],
       }),
@@ -126,12 +126,12 @@ const config: Config = {
       {
         name: 'keywords',
         content:
-          'X-English, XeraFun, XeraFun英语, 英语学习, 专升本英语, 13000英语, 13000专升本, PETS-3, PET3, 自考英语二, 英语语法, 英语词汇, 英语写作打卡, 英语听力',
+          'English.XeraFun, X-English, XeraFun, XeraFun英语, 英语学习, 专升本英语, 13000英语, 13000专升本, PETS-3, PET3, 自考英语二, 英语语法, 英语词汇, 英语写作打卡, 英语听力',
       },
       {
         name: 'description',
         content:
-          'X-English 是 XeraFun 旗下的系统化英语学习平台。涵盖英语语法体系、分级词汇、PETS-3专项备考、自考13000专升本英语及交互式写作打卡工具。',
+          'English.XeraFun 是 XeraFun 旗下的系统化英语学习平台。涵盖英语语法体系、分级词汇、PETS-3专项备考、自考13000专升本英语及交互式写作打卡工具。',
       },
       {
         name: 'author',
@@ -139,7 +139,7 @@ const config: Config = {
       },
       {
         property: 'og:site_name',
-        content: 'X-English | XeraFun',
+        content: 'English.XeraFun',
       },
       {
         property: 'og:type',
@@ -159,9 +159,9 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'X-English',
+      title: 'English.XeraFun',
       logo: {
-        alt: 'X-English Logo',
+        alt: 'English.XeraFun Logo',
         src: 'img/logo.svg',
       },
       items: [
@@ -204,7 +204,7 @@ const config: Config = {
         {
           href: 'https://xerafun.com',
           position: 'right',
-          label: '🏠 XeraFun 主站',
+          label: '🏠 XeraFun',
         },
         {
           href: 'https://github.com/xerafun/x-english',
@@ -237,13 +237,14 @@ const config: Config = {
         {
           title: 'XeraFun 矩阵',
           items: [
-            {label: 'XeraFun 官网主站', href: 'https://xerafun.com'},
-            {label: 'X-English 平台', href: 'https://english.xerafun.com'},
+            {label: 'XeraFun 主站', href: 'https://xerafun.com'},
+            {label: 'Terminal.XeraFun', href: 'https://terminal.xerafun.com'},
+            {label: 'Poker.XeraFun', href: 'https://poker.xerafun.com'},
             {label: 'GitHub 源码', href: 'https://github.com/xerafun/x-english'},
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} X-English · Powered by XeraFun. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} English.XeraFun. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

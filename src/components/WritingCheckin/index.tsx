@@ -278,7 +278,7 @@ export default function WritingCheckin(): React.ReactNode {
 
     ctx.fillStyle = '#18E299'; // Primary color
     ctx.font = 'bold 44px Inter, "Noto Sans SC", sans-serif';
-    ctx.fillText('X-English 写作打卡', 50, 75);
+    ctx.fillText('English.XeraFun 写作打卡', 50, 75);
 
     ctx.fillStyle = '#666666';
     ctx.font = '28px Inter, "Noto Sans SC", sans-serif';
@@ -334,7 +334,7 @@ export default function WritingCheckin(): React.ReactNode {
     ctx.fillStyle = '#aaaaaa';
     ctx.font = '24px Inter, "Noto Sans SC", sans-serif';
     ctx.fillText('长按识别二维码或扫码', 50, height - 100);
-    ctx.fillText('访问 x-english.pages.dev 获取更多英语资料', 50, height - 55);
+    ctx.fillText('访问 english.xerafun.com 获取更多英语资料', 50, height - 55);
 
     // Convert to image
     const dataUrl = canvas.toDataURL('image/png');
