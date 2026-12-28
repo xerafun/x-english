@@ -39,7 +39,7 @@
     "@types/react": "^19.3.4",
     "sharp": "^0.35.6",
     "typescript": "~5.9.3",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   },
   "browserslist": {
     "production": [
